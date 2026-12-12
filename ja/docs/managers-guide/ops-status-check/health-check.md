@@ -80,7 +80,7 @@ updated: 2026-08-12
 < X-Frame-Options: SAMEORIGIN
 < X-Xss-Protection: 1; mode=block
 < X-Content-Type-Options: nosniff
-< Set-Cookie: .AspNetCore.Session=CfDJ8BhRE%2F1n6gFEg%2FFi5QpkmjYBXzH3hLQuPSWT3%2FWSicn0%2FoTkvL0gQxL0PhIpEllpSThoIScuxLx%2BBkzflF7s6QtQ0KQbEZHNj6GFer1zDY31zIheRbyVqmuE%2FFCy3jFYe0YyRRwZCVcEDIngCpWN7ShO5eDwpYHh0rSTSwTqNrbg; path=/; samesite=lax; httponly
+< Set-Cookie: .AspNetCore.Session=xxxxx...; path=/; samesite=lax; httponly
 < Date: Fri, 30 Aug 2024 07:46:49 GMT
 <
 Healthy* Connection #0 to host localhost left intact
@@ -123,7 +123,7 @@ Healthy* Connection #0 to host localhost left intact
 < X-Frame-Options: SAMEORIGIN
 < X-Xss-Protection: 1; mode=block
 < X-Content-Type-Options: nosniff
-< Set-Cookie: .AspNetCore.Session=CfDJ8BhRE%2F1n6gFEg%2FFi5QpkmjbLLy0X9bkXSSPBceSDvwq0hxTGGAn%2BvIlQvdTzLl1MXvJdDKZ1pIIzHiRPLyQXvrbfMPZ%2FuRDj%2BY9yC60FDJ6X0s2nDzb%2B5cA234mlFzZCFd5lhEe6aO0u3V8T0OBdm1d5WOVj1QDxTX6iMSTLykpd; path=/; samesite=lax; httponly
+< Set-Cookie: .AspNetCore.Session=xxxxx...; path=/; samesite=lax; httponly
 < Date: Fri, 30 Aug 2024 09:31:56 GMT
 <
 Unhealthy* Connection #0 to host localhost left intact
@@ -197,7 +197,7 @@ Unhealthy* Connection #0 to host localhost left intact
 < X-Frame-Options: SAMEORIGIN
 < X-Xss-Protection: 1; mode=block
 < X-Content-Type-Options: nosniff
-< Set-Cookie: .AspNetCore.Session=CfDJ8BhRE%2F1n6gFEg%2FFi5QpkmjaiitMqPqEs7TbYFEEFcn15Jp4YlUELnyMVYVOWv8Gxm9ulRUliba3n9iqP2LUPxXyjkAtR64tjpiU6KI6d8uvYTYwSuMQltVPqREVq0aIYJdZJz7MpPzwcgd%2FZfr49Vr20ivKL5xDaVY8UHGUNjapU; path=/; samesite=lax; httponly
+< Set-Cookie: .AspNetCore.Session=xxxxx...; path=/; samesite=lax; httponly
 < Date: Fri, 06 Sep 2024 04:33:53 GMT
 <
 {"status":"Healthy","totalDuration":"00:00:00.0034430","entries":{"sqlserver":{"data":{},"duration":"00:00:00.0032497","status":"Healthy","tags":[]}}}* Connection #0 to host localhost left intact
@@ -240,7 +240,7 @@ Unhealthy* Connection #0 to host localhost left intact
 < X-Frame-Options: SAMEORIGIN
 < X-Xss-Protection: 1; mode=block
 < X-Content-Type-Options: nosniff
-< Set-Cookie: .AspNetCore.Session=CfDJ8BhRE%2F1n6gFEg%2FFi5QpkmjbdJ%2BduGBq4Z0W3jus8FOO73FKVvJnG3%2FLl7BY6xMs78%2BnhDKEqvQIPgzAzlQK0pmILAQNNw8nMUfSjdkW1QtGKMx%2Fklg95mZEo44NtHfsgKX5a7ikO%2BSpAe%2Bqqe7DuxAsNeDHxXdgFT8rOIur7ELB7; path=/; samesite=lax; httponly
+< Set-Cookie: .AspNetCore.Session=xxxxx...; path=/; samesite=lax; httponly
 < Date: Fri, 06 Sep 2024 04:31:31 GMT
 <
 {"status":"Unhealthy","totalDuration":"00:00:00.0096425","entries":{"sqlserver":{"data":{},"description":"サーバーとの接続を正常に確立しましたが、ログイン中にエラーが発生しました。 (provider: SSL プロバイダー, error: 0 - 信頼されていない機関によって証 明書チェーンが発行されました。)","duration":"00:00:00.0081609","exception":"サーバーとの接続を正常に確立しましたが、ログイン中にエラーが発生しました。 (provider: SSL プロバイダー, error: 0 - 信頼されていない機関によって証明書チェーンが発行されました。)","status":"Unhealthy","tags":[]}}}* Connection #0 to host localhost left intact

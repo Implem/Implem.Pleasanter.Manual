@@ -75,7 +75,7 @@ import json
 site_id = 620
 
 # APIキーを指定
-api_key = "de06bdbced9d395f1cf3f7afb8b084f95718e2cfb7f0759efd13210e386b4b954dbf70cbfe6f56e32492c098816a45e37616f1ec2da0ea71d2f10527795225a2"
+api_key = "xxxxx..."
 
 # APIのURLを指定
 url = f"http://localhost/api/items/{site_id}/get"
